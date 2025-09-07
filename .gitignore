@@ -1,0 +1,23 @@
+# Ignore files
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables / secrets
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Datasets (optional – ignore raw data folder)
+data/raw/
+datasets/raw/
